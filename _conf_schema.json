@@ -1,0 +1,35 @@
+{
+    "enabled": {
+        "description": "启用外部 Agent 日报同步",
+        "type": "bool",
+        "default": true
+    },
+    "brief_file_path": {
+        "description": "脱敏摘要 Markdown 路径",
+        "hint": "由外部定时脚本生成的每日摘要文件路径",
+        "type": "string",
+        "default": "./data/agent_daily_brief.md"
+    },
+    "journal_root_dir": {
+        "description": "每日手账小票目录",
+        "hint": "存放 YYYY-MM-DD/journal_YYYY-MM-DD.md 与可选 _card.png 的根目录",
+        "type": "string",
+        "default": "./data/daily_journals"
+    },
+    "allowed_private_user_ids": {
+        "description": "允许注入的私聊用户 ID 白名单",
+        "hint": "默认为空（安全拒绝所有）；仅当私聊发送者在此列表中时注入，群聊一律彻底隔离",
+        "type": "list",
+        "default": []
+    },
+    "max_age_hours": {
+        "description": "摘要最大有效时长（小时）",
+        "type": "int",
+        "default": 18
+    },
+    "injection_hint": {
+        "description": "注入提示语",
+        "type": "string",
+        "default": "此乃主人今日跨端动态之背景感知，仅在谈及近况或日程时自然点破一二，切忌生硬复读。"
+    }
+}
