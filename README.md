@@ -8,9 +8,11 @@ An **AstrBot v4** plugin that silently syncs sanitized daily context from extern
   - Defaults to `allowed_private_user_ids: []` (safe deny-all until configured).
   - Never injects into group chats or non-whitelisted private chats.
 - **Silent Context Injection**: Appends your sanitized daily brief via `@filter.on_llm_request(priority=35)` only when fresh (`max_age_hours`).
-- **On-Demand Commands (Private Whitelist Only)**:
+- **On-Demand Commands & Auto-Push (Private Whitelist Only)**:
+  - `auto_push_receipt`: Automatically watches `journal_root_dir` and sends newly generated daily paperless receipts + card PNGs to `push_target_umos` (empty by default).
   - `/brief_status`: Inspect the currently loaded daily brief and its freshness.
-  - `/today_card`: Fetch today's (or latest) thermal receipt card image (`_card.png`), or automatically fall back to the Paperless Markdown Receipt (`journal_YYYY-MM-DD.md`).
+  - `/today_card`: Fetch today's (or latest) paperless receipt text + thermal card image (`_card.png`).
+  - `/push_receipt`: Manually trigger a proactive push to configured private targets.
 
 ## Installation
 

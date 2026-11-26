@@ -1,6 +1,6 @@
 name: astrbot_plugin_agent_brief_sync
 display_name: Agent 进度与见闻同步
 desc: 仅限私聊白名单用户的外部 Agent 日报静默注入与手账小票卡片查询插件
-version: v1.0.0
+version: v1.1.0
 author: OpenSourceCommunity
 repo: "https://github.com/xianhan2019-source/astrbot_plugin_agent_brief_sync"

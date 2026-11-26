@@ -10,6 +10,12 @@
         "type": "string",
         "default": "./data/agent_daily_brief.md"
     },
+    "extra_brief_file_path": {
+        "description": "附加生活/动态摘要路径（可选）",
+        "hint": "例如动态归纳或备忘摘要 Markdown 路径，留空则不读取",
+        "type": "string",
+        "default": ""
+    },
     "journal_root_dir": {
         "description": "每日手账小票目录",
         "hint": "存放 YYYY-MM-DD/journal_YYYY-MM-DD.md 与可选 _card.png 的根目录",
@@ -22,10 +28,26 @@
         "type": "list",
         "default": []
     },
+    "auto_push_receipt": {
+        "description": "自动私聊推送每日无纸化小票与卡片",
+        "type": "bool",
+        "default": false
+    },
+    "push_target_umos": {
+        "description": "主动私聊推送目标 UMO 列表",
+        "hint": "格式示例：default:FriendMessage:YOUR_USER_ID；默认为空（安全不推送）",
+        "type": "list",
+        "default": []
+    },
+    "push_check_interval_sec": {
+        "description": "小票落盘轮询间隔（秒）",
+        "type": "int",
+        "default": 60
+    },
     "max_age_hours": {
         "description": "摘要最大有效时长（小时）",
         "type": "int",
-        "default": 18
+        "default": 24
     },
     "injection_hint": {
         "description": "注入提示语",
